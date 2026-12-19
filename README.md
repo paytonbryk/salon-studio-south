@@ -1,5 +1,5 @@
-# Salon Studio South
-Static site for Salon Studio South, 6436 S. Cass, Westmont, IL. Phone (773) 416-4585.
+# Salon Studios South
+Static site for Salon Studios South, 6436 S. Cass, Westmont, IL. Phone (773) 416-4585.
 
 ## Deploy on Render
 New > **Static Site** > connect this repo. Build command: leave blank. Publish directory: `public`.
