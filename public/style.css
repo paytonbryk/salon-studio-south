@@ -144,3 +144,14 @@ footer a{color:#cfd9e6}
 .checks.dark li{color:var(--text)}
 .checks.dark{margin-bottom:30px}
 @media(max-width:900px){.room{grid-template-columns:1fr;gap:32px}.carousel{max-width:480px}}
+
+.price{font:700 22px var(--head);text-transform:uppercase;letter-spacing:.04em;color:var(--navy);margin-top:18px}
+.price span{font-size:72px;line-height:1;letter-spacing:0;margin-right:4px}
+.spec-intro .sub{font-size:17px;margin-top:6px}
+.contact-line{margin:32px 0 0;font-size:18px}
+
+nav a{white-space:nowrap}
+.logo .name{white-space:nowrap}
+@media(max-width:1100px){nav a.tel{display:none}}
+
+@media(max-width:900px){nav a.btn{display:none}}
