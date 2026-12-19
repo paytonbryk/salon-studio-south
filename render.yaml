@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: salon-studio-south
+    runtime: static
+    staticPublishPath: ./public

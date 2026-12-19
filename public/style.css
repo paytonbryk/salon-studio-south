@@ -1,0 +1,68 @@
+/* Salon Studio South — styled after the "Floral" TemplateMo layout:
+   sage page, bright green nav band, white content card, Trebuchet type. */
+:root{--sage:#96a183;--sage-lt:#d2dbbd;--sage-fld:#b2c290;--green:#5d8f00;--green-dk:#4d6715;--green-lt:#98e11d;--leaf:#518101;--ink:#494949;--body:#5a5a5a}
+*{box-sizing:border-box}
+html{background:#8f9b7c}
+body{margin:0;font-family:"Trebuchet MS",Tahoma,Verdana,sans-serif;font-size:16px;line-height:1.6;color:var(--body);background:url(images/body_bg.jpg) repeat-x;background-color:#8f9b7c}
+a{color:var(--ink)} a:hover{color:#000;text-decoration:none}
+.container{max-width:960px;margin:0 auto;padding:0 12px}
+header{background:url(images/header.jpg) center top/cover no-repeat;height:136px;position:relative;border-radius:0}
+.header-inner{max-width:960px;margin:0 auto;padding:0 12px;height:136px;display:flex;align-items:flex-end;justify-content:space-between}
+.logo{padding:0 0 12px 28px;color:#fff;text-decoration:none;line-height:1.1}
+.logo b{display:block;font-size:26px;color:#e8f5c8;letter-spacing:.5px;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.logo span{font-size:12px;color:var(--green-lt);letter-spacing:2px;text-transform:uppercase}
+nav ul{list-style:none;margin:0;padding:0 0 14px;display:flex;gap:6px}
+nav a{display:block;color:#fff;text-decoration:none;font-size:14px;padding:7px 16px;border-radius:4px}
+nav a:hover,nav a.current{background:rgba(35,55,0,.45)}
+.card{background:#fff;margin-top:1px;padding:28px 28px 8px}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;grid-template-areas:'head cta' 'art cta';gap:12px 28px;align-items:start}
+.head{grid-area:head}.art{grid-area:art}.cta{grid-area:cta}
+.hero img{width:100%;height:auto;display:block;border:7px solid #e7edd9;border-radius:8px}
+.badge{display:inline-block;background:var(--green);color:#fff;font-size:13px;letter-spacing:2px;text-transform:uppercase;padding:4px 12px;border-radius:3px;margin-bottom:8px}
+h1{font-size:40px;line-height:1.1;margin:0 0 10px;color:#006600;font-variant:small-caps}
+h2{font-size:24px;color:#006600;font-variant:small-caps;margin:0 0 12px;padding:6px 0 6px 14px;background:linear-gradient(90deg,#e3e9d3,#fff);border-left:5px solid var(--green)}
+.lead{font-size:17px;margin:0 0 18px;color:#444}
+.cta{background:#eef3e1;border:1px solid var(--sage-fld);border-radius:10px;padding:18px}
+.cta h3{margin:0 0 4px;color:var(--green-dk);font-size:19px}
+.cta p{margin:0 0 12px;font-size:14px}
+form{display:grid;gap:10px}
+label{font-size:12px;font-weight:bold;color:var(--green-dk);text-transform:uppercase;letter-spacing:1px}
+input[type=email],input[type=tel]{width:100%;padding:12px;font:inherit;color:var(--green-dk);background:#fff;border:1px solid var(--sage-fld);border-radius:4px}
+input:focus{outline:2px solid var(--green);outline-offset:1px}
+button{cursor:pointer;font:inherit;font-weight:bold;font-size:17px;color:#fff;border:0;border-radius:6px;padding:14px;background:linear-gradient(#6b9d12,#4d7a00);box-shadow:0 2px 0 #35560a}
+button:hover{background:linear-gradient(#78ad1a,#568a00)} button:disabled{opacity:.6;cursor:wait}
+.hp{position:absolute;left:-9999px;height:0;overflow:hidden}
+.msg{font-size:14px;min-height:20px;margin:0} .msg.ok{color:#2c6b00;font-weight:bold} .msg.err{color:#a02020}
+section{padding:14px 0 22px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat{background:linear-gradient(#f4f7ea,#e9efd8);border:1px solid #dfe7cc;border-radius:10px;padding:18px;text-align:center}
+.feat img{width:84px;height:84px;margin-bottom:6px}
+.feat h3{margin:0 0 6px;color:var(--leaf);font-size:18px}
+.feat p{margin:0;font-size:14px}
+.about{display:grid;grid-template-columns:1fr 200px;gap:24px;align-items:start}
+.about p{margin:0 0 12px}
+.loc{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+
+.loc address{font-style:normal;font-size:18px;color:#333}
+footer{background:#fff;border-radius:0 0 14px 14px;text-align:center;font-size:13px;padding:18px;color:#777;border-top:1px solid #e5ebd4}
+@media(max-width:760px){
+ header{height:170px}
+ .header-inner{height:170px;flex-direction:column;align-items:center;justify-content:flex-end}
+ .logo{padding:0;text-align:center}.logo b{font-size:22px}.logo span{font-size:10px;letter-spacing:1px}
+ nav ul{padding:6px 0 10px} nav a{padding:5px 10px;font-size:13px}
+ .hero{grid-template-columns:1fr;grid-template-areas:'head' 'cta' 'art'} .about{grid-template-columns:1fr} .cols{grid-template-columns:1fr} h1{font-size:32px} .card{padding:20px 16px 4px}
+}
+
+.carousel{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border:7px solid #e7edd9;border-radius:8px}
+.track::-webkit-scrollbar{display:none}
+.track img{flex:0 0 100%;width:100%;height:auto;scroll-snap-align:center;display:block}
+.nav{position:absolute;top:calc(50% - 24px);width:44px;height:44px;border-radius:50%;padding:0;font-size:30px;line-height:40px;z-index:2;box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.prev{left:14px}.next{right:14px}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:10px}
+.dots button{width:12px;height:12px;padding:0;border-radius:50%;background:#b2c290;box-shadow:none}.dots button.on{background:var(--green)}
+.store{width:100%;max-width:520px;height:auto;border:7px solid #e7edd9;border-radius:8px;display:block;margin:0 0 16px}
+.loc img:not(.store){width:84px;height:84px}
+
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}.pair img{width:100%;height:auto;border:7px solid #e7edd9;border-radius:8px;display:block}
+@media(max-width:760px){.pair{grid-template-columns:1fr}}

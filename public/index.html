@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salon Studio South | Private Salon Suites in Westmont, IL — One Spot Open</title>
+<meta name="description" content="Salon Studio South offers private salon space for independent hair stylists at 6436 S. Cass, Westmont, IL. One spot is currently open.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#top"><b>Salon Studio South</b><span>Private space for independent stylists</span></a>
+    <nav aria-label="Main"><ul>
+      <li><a class="current" href="#open">Open Spot</a></li>
+      <li><a href="#photos">The Room</a></li>
+      <li><a href="#amenities">The Space</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#location">Location</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="container" id="top">
+  <div class="card" id="open">
+    <div class="hero">
+      <div class="head">
+        <span class="badge">Now Available</span>
+        <h1>One Spot Open</h1>
+        <p class="lead">A private salon space is available at Salon Studio South for an independent hair stylist. Great location, a calm place to work, and a community that respects your craft.</p>
+      </div>
+      <img class="art" src="images/hero.jpg" alt="Illustration of a bright salon with mirrors, styling chairs and plants" width="1400" height="560">
+      <div class="cta">
+        <h3>Interested? Let us know.</h3>
+        <p>Leave your email and phone number and we'll reach out to you.</p>
+        <form id="interest" action="https://formsubmit.co/jeffreybryk@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New interest: open spot at Salon Studio South">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_template" value="table">
+          <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(630) 555-0123" required></div>
+          <div class="hp" aria-hidden="true"><label>Website <input name="_honey" tabindex="-1" autocomplete="off"></label></div>
+          <button type="submit">I'm Interested</button>
+          <p class="msg" id="msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="card" id="photos">
+    <section>
+      <h2>The Open Room</h2>
+      <div class="carousel" aria-roledescription="carousel" aria-label="Photos of the available room">
+        <button class="nav prev" type="button" aria-label="Previous photo">&#8249;</button>
+        <div class="track" id="track" tabindex="0">
+          <img src="images/room1.jpg" alt="Available room, photo 1 (placeholder)" width="1200" height="800">
+          <img src="images/room2.jpg" alt="Available room, photo 2 (placeholder)" width="1200" height="800" loading="lazy">
+          <img src="images/room3.jpg" alt="Available room, photo 3" width="1200" height="800" loading="lazy">
+          <img src="images/room4.jpg" alt="Available room, photo 4" width="1200" height="800" loading="lazy">
+        </div>
+        <button class="nav next" type="button" aria-label="Next photo">&#8250;</button>
+        <div class="dots" id="dots"></div>
+      </div>
+    </section>
+  </div>
+
+  <div class="card" id="amenities">
+    <section>
+      <h2>The Space</h2>
+      <div class="cols">
+        <div class="feat"><img src="images/icon_suite.png" alt=""><h3>Private Salon Space</h3><p>Your own space to work with your own clients, your own way.</p></div>
+        <div class="feat"><img src="images/icon_sink.png" alt=""><h3>Communal Hair Sinks</h3><p>Shared shampoo sinks for the whole studio, kept ready for use.</p></div>
+        <div class="feat"><img src="images/icon_kitchen.png" alt=""><h3>Shared Kitchen</h3><p>A kitchen for lunch, coffee and a quiet break between clients.</p></div>
+      </div>
+      <div class="pair">
+        <img src="images/common1.jpg" alt="Shared common space, photo 1" width="1200" height="800" loading="lazy">
+        <img src="images/common2.jpg" alt="Shared common space, photo 2" width="1200" height="800" loading="lazy">
+      </div>
+    </section>
+  </div>
+
+  <div class="card" id="about">
+    <section>
+      <h2>About Salon Studio South</h2>
+      <p>Salon Studio South provides private salon space for independent hair stylists. Each stylist has room to run their own business and build their own clientele, with shared amenities that make the day easier, including communal hair sinks and a kitchen.</p>
+      <p>We believe a good workplace is a respectful one. Our goal is a calm, professional setting in a convenient Westmont location, where stylists can focus on their clients and their craft.</p>
+    </section>
+  </div>
+
+  <div class="card" id="location">
+    <section>
+      <h2>Find Us</h2>
+      <img class="store" src="images/storefront.jpg" alt="Salon Studio South storefront (placeholder)" width="1200" height="800" loading="lazy">
+      <div class="loc">
+        <img src="images/icon_pin.png" alt="">
+        <address><strong>Salon Studio South</strong><br>6436 S. Cass<br>Westmont, IL<br>
+          <a href="tel:+17734164585">(773) 416-4585</a><br>
+          <a href="https://www.google.com/maps/search/?api=1&query=6436+S+Cass+Ave+Westmont+IL" target="_blank" rel="noopener">Get directions</a></address>
+      </div>
+    </section>
+  </div>
+  <footer>&copy; <span id="yr">2026</span> Salon Studio South &middot; 6436 S. Cass, Westmont, IL &middot; <a href="tel:+17734164585">(773) 416-4585</a></footer>
+</div>
+
+<script>
+document.getElementById("yr").textContent = new Date().getFullYear();
+const form = document.getElementById("interest"), msg = document.getElementById("msg");
+form.addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  const btn = form.querySelector("button");
+  msg.className = "msg"; msg.textContent = "";
+  const data = Object.fromEntries(new FormData(form)); if (data._honey) return;
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email || "")) { msg.className = "msg err"; msg.textContent = "Please enter a valid email."; return; }
+  if ((data.phone || "").replace(/\D/g, "").length < 10) { msg.className = "msg err"; msg.textContent = "Please enter a valid phone number."; return; }
+  btn.disabled = true; btn.textContent = "Sending…";
+  try {
+    const r = await fetch("https://formsubmit.co/ajax/jeffreybryk@gmail.com", { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify({ ...data, _subject: "New interest: open spot at Salon Studio South", _template: "table", _captcha: "false" }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || String(j.success) !== "true") throw new Error("Sorry, something went wrong. Please call (773) 416-4585.");
+    form.reset(); msg.className = "msg ok"; msg.textContent = "Thank you! We received your info and will be in touch soon.";
+  } catch (e) { msg.className = "msg err"; msg.textContent = e.message; }
+  btn.disabled = false; btn.textContent = "I'm Interested";
+});
+
+const track = document.getElementById("track"), dots = document.getElementById("dots");
+const slides = track.children, step = () => track.clientWidth;
+[...slides].forEach((_, i) => { const d = document.createElement("button"); d.type = "button"; d.setAttribute("aria-label", "Photo " + (i + 1)); d.onclick = () => track.scrollTo({ left: i * step(), behavior: "smooth" }); dots.appendChild(d); });
+const mark = () => { const i = Math.round(track.scrollLeft / step()); [...dots.children].forEach((d, k) => d.classList.toggle("on", k === i)); };
+track.addEventListener("scroll", mark); mark();
+document.querySelector(".prev").onclick = () => track.scrollBy({ left: -step(), behavior: "smooth" });
+document.querySelector(".next").onclick = () => track.scrollBy({ left: step(), behavior: "smooth" });
+</script>
+</body>
+</html>
